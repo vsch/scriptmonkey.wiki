@@ -12,6 +12,7 @@ If you are familiar with Rhino JavaScript engine you can review the differences 
 
 #### Table of Contents
 [[Installation]]
+
 [[Troubleshooting]]
 
 Demos
