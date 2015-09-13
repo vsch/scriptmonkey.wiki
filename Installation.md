@@ -23,4 +23,4 @@ You can install the plugin two different ways:
 
 4. You should see the Script Monkey tool window and main menu item in the IDE.
 
-If you installed the plugin but are experiencing problems please see the [[Troubleshootin]] guide.
+If you installed the plugin but are experiencing problems please see the [[Troubleshooting]] guide.
