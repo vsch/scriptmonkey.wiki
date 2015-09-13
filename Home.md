@@ -10,6 +10,9 @@ Thanks to the embedded Nashorn & Scripting API it is an all-in-one plugin which 
 
 If you are familiar with Rhino JavaScript engine you can review the differences between Rhino and Nashorn in the [Rhino Migration Guide](https://wiki.openjdk.java.net/display/Nashorn/Rhino+Migration+Guide).
 
+#### Table of Contents
+[[Installation]]
+
 Demos
 -----
 Instead of explaining what this plugin can do in words, we wanted to show some in action. 
