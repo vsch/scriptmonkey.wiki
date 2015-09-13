@@ -1,7 +1,7 @@
 Troubleshooting
 ===============
 
-### Script Monkey Plugin causes exception *Could not load Script Engine*
+### Script Monkey Plugin causes exception: *Could not load Script Engine*
 
 The nashorn.jar files is needed to run this plugin. This error means that the boot jdk for the IDE does not have this library included. You will need to change the boot jdk for the IDE to use this plugin, see [[Changing Boot JDK]]
 
