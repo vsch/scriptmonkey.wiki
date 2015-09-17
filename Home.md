@@ -1,8 +1,3 @@
-Script Monkey Plugin for IntelliJ
-=================================
-
-Introduction
-------------
 
 **Script Monkey** is an [IntelliJ plugin](http://plugins.jetbrains.com/plugin?pr=idea&pluginId=3674) that helps achieve the power & flexibilities of JavaScript scripting in a *plugin* environment. In other words, it helps Java achieve the best of both worlds.
 
@@ -16,6 +11,12 @@ If you are familiar with Rhino JavaScript engine you can review the differences 
 [[Changing Boot JDK]]
 
 [[Troubleshooting]]
+
+[[Global Objects]]
+
+[[How Script Monkey Works]]
+
+[[How to write plugin scripts]]
 
 Demos
 -----
