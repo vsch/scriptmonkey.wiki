@@ -8,7 +8,7 @@ Essentially the embedded Nashorn & Scripting API gives the ability to call Java 
 
 ### Plugin scripts without using IntelliJ's Open API
 
-If you are going to write plugin script that is not going to use any of IntelliJ's functionality or features, then you can jump right on and get cracking on Javascript code. Browse the samples folder to get some idea of how some of scripts are written. `FileStatistics.js` and `EchoEnvironmentVariables.js` do not use any of IntelliJ's feature. These scripts might be a good starting point.
+If you are going to write plugin script that is not going to use any of IntelliJ's functionality or features, then you can jump right on and get cracking on Javascript code. Browse the samples folder to get some idea of how some of scripts are written. [`FileStatistics.js`](https://github.com/vsch/scriptmonkey/blob/master/src/main/archive/js/samples/FileStatistics.js) and [`EchoEnvironmentVariables.js`](https://github.com/vsch/scriptmonkey/blob/master/src/main/archive/js/samples/EchoEnvironmentVariables.js) do not use any of IntelliJ's feature. These scripts might be a good starting point.
 
 ### Plugin scripts using IntelliJ's Open API
 
